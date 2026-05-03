@@ -1,0 +1,40 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+A{
+    
+    background-color: #111827;
+    padding: 10px;
+}
+
+nav {
+    background-color: #272626;
+    padding: 10px;
+    text-align: left;
+  } 
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+   
+}
+.container {
+    padding: 20px;
+    text-align: left; 
+}
+.school-img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+h1, h2 {
+    color: #9c9797;
+}
+
+ul {
+    padding-left: 20px;
+}
